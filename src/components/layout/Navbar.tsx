@@ -4,7 +4,7 @@ import { Menu, X, Phone, ChevronDown } from "lucide-react";
 import { navigationConfig } from "@/config/navigationConfig";
 import { collegeConfig } from "@/config/collegeConfig";
 import { contactConfig } from "@/config/contactConfig";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.jpg";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { AdvertisementBanner } from "@/components/sections/AdvertisementBanner";
@@ -65,9 +65,9 @@ export const Navbar = () => {
           )}>
             {/* Logo */}
             <NavLink to="/" className="flex items-center gap-3 hover:opacity-90 transition-all duration-300 group">
-              <img 
-                src={logo} 
-                alt={collegeConfig.name} 
+              <img
+                src={logo}
+                alt={collegeConfig.name}
                 className={cn(
                   "w-auto transition-all duration-300 group-hover:scale-105",
                   isScrolled ? "h-12" : "h-14"
@@ -104,9 +104,9 @@ export const Navbar = () => {
 
             {/* CTA Button */}
             <div className="hidden lg:flex items-center gap-4">
-              <Button 
-                asChild 
-                variant="default" 
+              <Button
+                asChild
+                variant="default"
                 className="bg-accent text-accent-foreground hover:bg-accent/90 font-semibold shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105"
               >
                 <NavLink to="/admissions">Apply Now</NavLink>
@@ -152,7 +152,7 @@ export const Navbar = () => {
                         : "text-foreground hover:bg-muted hover:translate-x-2"
                     )
                   }
-                  style={{ 
+                  style={{
                     transitionDelay: isOpen ? `${index * 50}ms` : '0ms',
                     transform: isOpen ? 'translateX(0)' : 'translateX(-20px)',
                     opacity: isOpen ? 1 : 0
@@ -161,9 +161,9 @@ export const Navbar = () => {
                   {item.label}
                 </NavLink>
               ))}
-              <Button 
-                asChild 
-                variant="default" 
+              <Button
+                asChild
+                variant="default"
                 className="mt-2 bg-accent text-accent-foreground hover:bg-accent/90 font-semibold"
               >
                 <NavLink to="/admissions">Apply Now</NavLink>

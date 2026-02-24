@@ -4,7 +4,7 @@ import { collegeConfig } from "@/config/collegeConfig";
 import { contactConfig } from "@/config/contactConfig";
 import { socialLinksConfig } from "@/config/socialLinksConfig";
 import { footerLinks } from "@/config/navigationConfig";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.jpg";
 
 export const Footer = () => {
   const scrollToTop = () => {
